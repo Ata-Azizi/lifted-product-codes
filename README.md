@@ -12,7 +12,7 @@ Notebook: [`lifted_product_codes.ipynb`](lifted_product_codes.ipynb) (saved with
 ## What it does
 
 - Polynomials and circulants: products, commutativity and $a^* \leftrightarrow$ transpose, checked.
-- Lifted product $H_X = [A \otimes I \mid I \otimes B^*]$, $H_Z = [I \otimes B \mid A^* \otimes I]$, with $H_X H_Z^T = 0$ checked; $k$ from GF(2) ranks; paired logical operators.
+- Lifted product $H_X = [A \otimes I \mid I \otimes B^{\ast}]$, $H_Z = [I \otimes B \mid A^{\ast} \otimes I]$, with $H_X H_Z^T = 0$ checked; $k$ from GF(2) ranks; paired logical operators.
 - Exact $d_X$, $d_Z$ with Z3 (XOR constraints and a cardinality bound). Every Z3 witness is checked directly, and the search is cross checked by brute force on a small code.
 - Bias tailoring: Hadamard on all qubits of the second block; symplectic commutation of stabilizers and logicals checked; distances against pure Z and pure X noise.
 - Code capacity BP-OSD (`ldpc`, OSD-CS order 7) on the symplectic check matrix, $\eta = 1, 100, 10^4$.
