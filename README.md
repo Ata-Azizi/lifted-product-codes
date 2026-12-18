@@ -1,7 +1,7 @@
 # Bias tailored lifted product codes
 
 > [!NOTE]
-> Code rewritten and cleaned up in December 2026. AI assistance was used for code cleanup, debugging, and refinement of the notebook's Markdown documentation.
+> Code rewritten and cleaned up in December 2026. AI assistance was used for debugging, and refinement of the notebook's Markdown documentation.
 
 High rate quantum LDPC codes for Z biased qubits such as cat qubits. The notebook builds quasi-cyclic lifted product (LP) codes from small protographs over $\mathbb{F}_2[x]/(x^L-1)$, computes their distances exactly with Z3, applies bias tailoring by local Hadamards, and compares the CSS and tailored codes with BP-OSD under biased noise.
 
